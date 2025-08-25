@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.www.encna.org	TRUE	/	FALSE	1999999999	__cf_bm	GC1.AoIU4uzAsrahXrtVQ4h5x3KD3IR5gTwrzsGkGdg-1756065610-1.0.1.1-dYfIRfONVWOJEZW5JwOEai3FCkNI1FOKirkIsl_8n.h8nABMu4i.R8wb0c.2Ntvqrgj8oPo0QqLstOb1kCklGwlpSZbiiIQJYEfKxCyCDMU
+www.encna.org	TRUE	/	FALSE	1999999999	SameSite	None
+
